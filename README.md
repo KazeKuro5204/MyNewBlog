@@ -1,1 +1,1 @@
-# MyNewBlog
+# MY-STATIC-BLOG
